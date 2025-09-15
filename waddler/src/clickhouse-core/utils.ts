@@ -1,4 +1,4 @@
-import { TupleParam } from '@clickhouse/client';
+import { TupleParam } from '@clickhouse/client-common';
 
 export function makeClickHouseArray(array: any[], typeToCast?: string) {
 	let stringifyArray: boolean = true;

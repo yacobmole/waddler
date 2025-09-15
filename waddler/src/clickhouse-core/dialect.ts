@@ -1,4 +1,4 @@
-import { TupleParam } from '@clickhouse/client';
+import { TupleParam } from '@clickhouse/client-common';
 import type { ClickHouseSQLTemplate } from '../clickhouse/session.ts';
 import { Dialect, SQLCommonParam, SQLDefault, SQLIdentifier, SQLRaw, SQLValues } from '../sql-template-params.ts';
 import type { Identifier, IdentifierObject, Raw, Value, Values } from '../types.ts';
